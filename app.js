@@ -75,6 +75,16 @@ const TRANSLATIONS = {
       "if that better matches your tracking style.",
     calendarLog: "Calendar Log", income: "Income", more: "more",
     prevMonth: "Previous month", nextMonth: "Next month", guide: "Guide",
+    close: "Close", untitled: "Untitled",
+    setIncomeHint: "Enter your paycheck — or paycheck plus extra income, whichever fits how you'd like to track.",
+    txInputPlaceholder: 'e.g. "20.67 dinner", "1200 rent", "500 invest"',
+    txHint: "Type an amount and a description. We'll guess the category.",
+    myAssetsHint: "Set your current balances here. These are not connected to the monthly cashflow yet — just an overview of where your money sits.",
+    spent: "Spent", saved: "Saved", invested: "Invested", remaining: "Remaining",
+    noTxThisMonth: "No transactions for this month.",
+    timeInfo: "{remaining} left / {n} days remaining",
+    pouchMeta: "of {amount} income",
+    deleteSnapshotConfirm: "Delete this snapshot?",
   },
   ko: {
     cashflow: "캐시플로우", myAssets: "내 자산",
@@ -108,6 +118,16 @@ const TRANSLATIONS = {
       "월급만 입력해도 되고, 추가 수입을 포함해도 됩니다.",
     calendarLog: "캘린더 기록", income: "수입", more: "더보기",
     prevMonth: "이전 달", nextMonth: "다음 달", guide: "가이드",
+    close: "닫기", untitled: "제목 없음",
+    setIncomeHint: "월급이나 추가 수입을 포함해 입력하세요.",
+    txInputPlaceholder: '예: "20.67 저녁", "1200 월세", "500 투자"',
+    txHint: "금액과 설명을 입력하면 카테고리를 자동으로 분류합니다.",
+    myAssetsHint: "현재 잔액을 여기에서 설정하세요. 월간 현금 흐름과는 연결되지 않으며, 자산 현황을 한눈에 보기 위한 페이지입니다.",
+    spent: "지출", saved: "저축", invested: "투자", remaining: "잔액",
+    noTxThisMonth: "이번 달 거래 내역이 없습니다.",
+    timeInfo: "잔액 {remaining} · {n}일 남음",
+    pouchMeta: "수입 {amount} 중",
+    deleteSnapshotConfirm: "이 스냅샷을 삭제할까요?",
   },
   zh: {
     cashflow: "现金流", myAssets: "我的资产",
@@ -141,6 +161,16 @@ const TRANSLATIONS = {
       "你可以只记录工资，也可以加入额外收入。",
     calendarLog: "日历记录", income: "收入", more: "更多",
     prevMonth: "上个月", nextMonth: "下个月", guide: "指南",
+    close: "关闭", untitled: "未命名",
+    setIncomeHint: "请输入工资，或工资加上额外收入。",
+    txInputPlaceholder: '例如："20.67 晚餐"、"1200 房租"、"500 投资"',
+    txHint: "输入金额和描述，我们会自动分类。",
+    myAssetsHint: "在这里设置当前余额。这些数值不会与月度现金流相连，仅作为资产总览。",
+    spent: "已支出", saved: "已储蓄", invested: "已投资", remaining: "剩余",
+    noTxThisMonth: "本月暂无交易记录。",
+    timeInfo: "剩余 {remaining} / 还剩 {n} 天",
+    pouchMeta: "占收入 {amount}",
+    deleteSnapshotConfirm: "确定删除此快照？",
   },
   ja: {
     cashflow: "キャッシュフロー", myAssets: "資産",
@@ -174,6 +204,16 @@ const TRANSLATIONS = {
       "給料だけでも、追加収入を含めてもかまいません。",
     calendarLog: "カレンダー記録", income: "収入", more: "もっと",
     prevMonth: "前月", nextMonth: "翌月", guide: "ガイド",
+    close: "閉じる", untitled: "無題",
+    setIncomeHint: "給料、または給料に追加収入を含めて入力してください。",
+    txInputPlaceholder: '例：「20.67 夕食」、「1200 家賃」、「500 投資」',
+    txHint: "金額と説明を入力すると、自動でカテゴリを分類します。",
+    myAssetsHint: "現在の残高をここで設定します。月間キャッシュフローとは連動せず、資産の概要を確認するためのページです。",
+    spent: "支出", saved: "貯蓄額", invested: "投資額", remaining: "残額",
+    noTxThisMonth: "今月の取引はありません。",
+    timeInfo: "残額 {remaining} / 残り {n} 日",
+    pouchMeta: "収入 {amount} のうち",
+    deleteSnapshotConfirm: "このスナップショットを削除しますか？",
   },
   es: {
     cashflow: "Flujo de caja", myAssets: "Mis activos",
@@ -207,6 +247,16 @@ const TRANSLATIONS = {
       "van a bolsillos separados. Puedes incluir solo tu nómina o añadir ingresos extra si encaja mejor con tu seguimiento.",
     calendarLog: "Registro del calendario", income: "Ingresos", more: "más",
     prevMonth: "Mes anterior", nextMonth: "Mes siguiente", guide: "Guía",
+    close: "Cerrar", untitled: "Sin título",
+    setIncomeHint: "Introduce tu nómina, o nómina más ingresos adicionales.",
+    txInputPlaceholder: 'ej. "20.67 cena", "1200 alquiler", "500 inversión"',
+    txHint: "Escribe una cantidad y una descripción. Adivinaremos la categoría.",
+    myAssetsHint: "Establece aquí tus saldos actuales. No están conectados al flujo de caja mensual; solo una visión general de tus activos.",
+    spent: "Gastado", saved: "Ahorrado", invested: "Invertido", remaining: "Restante",
+    noTxThisMonth: "No hay transacciones este mes.",
+    timeInfo: "Quedan {remaining} / {n} días restantes",
+    pouchMeta: "de {amount} de ingresos",
+    deleteSnapshotConfirm: "¿Eliminar esta instantánea?",
   },
   fr: {
     cashflow: "Trésorerie", myAssets: "Mes actifs",
@@ -240,6 +290,16 @@ const TRANSLATIONS = {
       "vont dans des poches distinctes. Vous pouvez n'inclure que votre salaire, ou ajouter des revenus supplémentaires.",
     calendarLog: "Journal du calendrier", income: "Revenus", more: "plus",
     prevMonth: "Mois précédent", nextMonth: "Mois suivant", guide: "Guide",
+    close: "Fermer", untitled: "Sans titre",
+    setIncomeHint: "Saisissez votre salaire, ou votre salaire plus un revenu supplémentaire.",
+    txInputPlaceholder: 'ex. « 20.67 dîner », « 1200 loyer », « 500 investissement »',
+    txHint: "Saisissez un montant et une description. Nous devinerons la catégorie.",
+    myAssetsHint: "Définissez ici vos soldes actuels. Ils ne sont pas connectés à la trésorerie mensuelle — c'est juste un aperçu de votre patrimoine.",
+    spent: "Dépensé", saved: "Épargné", invested: "Investi", remaining: "Reste",
+    noTxThisMonth: "Aucune transaction ce mois-ci.",
+    timeInfo: "Reste {remaining} / {n} jours restants",
+    pouchMeta: "sur {amount} de revenus",
+    deleteSnapshotConfirm: "Supprimer cet instantané ?",
   },
   de: {
     cashflow: "Cashflow", myAssets: "Vermögen",
@@ -273,6 +333,16 @@ const TRANSLATIONS = {
       "Sie können nur Ihr Gehalt erfassen oder zusätzliches Einkommen einbeziehen.",
     calendarLog: "Kalenderprotokoll", income: "Einkommen", more: "mehr",
     prevMonth: "Vorheriger Monat", nextMonth: "Nächster Monat", guide: "Anleitung",
+    close: "Schließen", untitled: "Ohne Titel",
+    setIncomeHint: "Gehalt eingeben — oder Gehalt plus zusätzliches Einkommen, je nach Vorliebe.",
+    txInputPlaceholder: 'z. B. „20.67 Abendessen", „1200 Miete", „500 Investition"',
+    txHint: "Betrag und Beschreibung eingeben. Die Kategorie wird automatisch erkannt.",
+    myAssetsHint: "Setzen Sie hier Ihre aktuellen Salden. Diese sind nicht mit dem monatlichen Cashflow verbunden — nur ein Überblick.",
+    spent: "Ausgegeben", saved: "Gespart", invested: "Investiert", remaining: "Verbleibend",
+    noTxThisMonth: "Keine Transaktionen in diesem Monat.",
+    timeInfo: "{remaining} übrig / noch {n} Tage",
+    pouchMeta: "von {amount} Einkommen",
+    deleteSnapshotConfirm: "Diesen Snapshot löschen?",
   },
 };
 
@@ -280,6 +350,17 @@ function t(key) {
   const lang = (state && state.settings && state.settings.language) || "en";
   const dict = TRANSLATIONS[lang] || TRANSLATIONS.en;
   return dict[key] || TRANSLATIONS.en[key] || key;
+}
+
+// Translate + interpolate {placeholders}
+function tFormat(key, vars) {
+  let s = t(key);
+  if (vars) {
+    for (const k of Object.keys(vars)) {
+      s = s.split("{" + k + "}").join(vars[k]);
+    }
+  }
+  return s;
 }
 
 const SPEND_CATEGORIES = ["rent", "subscriptions", "car", "other"];
@@ -439,7 +520,7 @@ function parseInput(text) {
     .trim();
   return {
     amount: Math.abs(amount),
-    description: description || "Untitled",
+    description: description || t("untitled"),
     category: categorize(description),
   };
 }
@@ -549,8 +630,10 @@ function render() {
   const today = new Date();
   const lastDay = new Date(today.getFullYear(), today.getMonth() + 1, 0).getDate();
   const daysRemaining = lastDay - today.getDate() + 1;
-  document.getElementById("time-info").textContent =
-    `${fmtMoney(totals.remaining)} left / ${daysRemaining} day${daysRemaining === 1 ? "" : "s"} remaining`;
+  document.getElementById("time-info").textContent = tFormat("timeInfo", {
+    remaining: fmtMoney(totals.remaining),
+    n: daysRemaining,
+  });
 
   // Income setup vs main UI
   const hasIncome = month.income > 0;
@@ -562,8 +645,8 @@ function render() {
   const flowExtra = document.getElementById("flow-extra");
   if (flowExtra) {
     const chips = [];
-    if (totals.saved > 0)    chips.push(`<span class="chip save">→ ${fmtMoney(totals.saved)} saving</span>`);
-    if (totals.invested > 0) chips.push(`<span class="chip inv">→ ${fmtMoney(totals.invested)} investment</span>`);
+    if (totals.saved > 0)    chips.push(`<span class="chip save">→ ${fmtMoney(totals.saved)} ${escapeHtml(t("catSaving"))}</span>`);
+    if (totals.invested > 0) chips.push(`<span class="chip inv">→ ${fmtMoney(totals.invested)} ${escapeHtml(t("catInvestment"))}</span>`);
     flowExtra.innerHTML = chips.join("");
   }
 
@@ -577,7 +660,7 @@ function render() {
 
   // Cashflow pocket
   document.getElementById("cashflow-amount").textContent = fmtMoney(totals.remaining);
-  document.getElementById("cashflow-meta").textContent = `of ${fmtMoney(month.income)} income`;
+  document.getElementById("cashflow-meta").textContent = tFormat("pouchMeta", { amount: fmtMoney(month.income) });
   const cashStage = document.getElementById("cashflow-coins");
   const unit = coinUnit(month.income);
   if (totals.remaining < 0) {
@@ -1050,7 +1133,7 @@ function renderSnapshots() {
     btn.addEventListener("click", (e) => {
       e.stopPropagation();
       const id = btn.getAttribute("data-snapshot-delete");
-      if (confirm(t("delete") + "?")) deleteSnapshot(id);
+      if (confirm(t("deleteSnapshotConfirm"))) deleteSnapshot(id);
     });
   });
 }
@@ -1264,7 +1347,7 @@ function renderTransactionList(monthKey) {
     const li = document.createElement("li");
     li.className = "subtle small";
     li.style.padding = "8px 6px";
-    li.textContent = "No transactions yet. Add one above.";
+    li.textContent = t("noTx");
     list.appendChild(li);
     return;
   }
@@ -1337,18 +1420,18 @@ function renderArchive() {
   }
   section.classList.remove("hidden");
   for (const key of keys) {
-    const t = monthTotals(key);
+    const totals = monthTotals(key);
     const card = document.createElement("div");
     card.className = "archive-card";
     card.addEventListener("click", () => openArchiveModal(key));
     card.innerHTML = `
       <h3>${monthLabel(key)}</h3>
-      <div class="row"><span>Income</span><span class="v">${fmtMoney(t.income)}</span></div>
-      <div class="row"><span>Spent</span><span class="v">${fmtMoney(t.spent)}</span></div>
-      <div class="row"><span>Saved</span><span class="v">${fmtMoney(t.saved)}</span></div>
-      <div class="row"><span>Invested</span><span class="v">${fmtMoney(t.invested)}</span></div>
-      <div class="remaining ${t.remaining < 0 ? "neg" : ""}">
-        Remaining: ${fmtMoney(t.remaining)}
+      <div class="row"><span>${escapeHtml(t("income"))}</span><span class="v">${fmtMoney(totals.income)}</span></div>
+      <div class="row"><span>${escapeHtml(t("spent"))}</span><span class="v">${fmtMoney(totals.spent)}</span></div>
+      <div class="row"><span>${escapeHtml(t("saved"))}</span><span class="v">${fmtMoney(totals.saved)}</span></div>
+      <div class="row"><span>${escapeHtml(t("invested"))}</span><span class="v">${fmtMoney(totals.invested)}</span></div>
+      <div class="remaining ${totals.remaining < 0 ? "neg" : ""}">
+        ${escapeHtml(t("remaining"))}: ${fmtMoney(totals.remaining)}
       </div>
     `;
     cards.appendChild(card);
@@ -1514,13 +1597,13 @@ function openArchiveModal(monthKey) {
 
 function renderArchiveModal(monthKey) {
   const month = state.months[monthKey];
-  const t = monthTotals(monthKey);
+  const totals = monthTotals(monthKey);
   document.getElementById("archive-title").textContent = monthLabel(monthKey);
   document.getElementById("archive-summary").innerHTML = `
-    <div class="item"><span class="label">Income</span><span class="val">${fmtMoney(t.income)}</span></div>
-    <div class="item"><span class="label">Spent</span><span class="val">${fmtMoney(t.spent)}</span></div>
-    <div class="item"><span class="label">Saved</span><span class="val">${fmtMoney(t.saved)}</span></div>
-    <div class="item"><span class="label">Invested</span><span class="val">${fmtMoney(t.invested)}</span></div>
+    <div class="item"><span class="label">${escapeHtml(t("income"))}</span><span class="val">${fmtMoney(totals.income)}</span></div>
+    <div class="item"><span class="label">${escapeHtml(t("spent"))}</span><span class="val">${fmtMoney(totals.spent)}</span></div>
+    <div class="item"><span class="label">${escapeHtml(t("saved"))}</span><span class="val">${fmtMoney(totals.saved)}</span></div>
+    <div class="item"><span class="label">${escapeHtml(t("invested"))}</span><span class="val">${fmtMoney(totals.invested)}</span></div>
   `;
   const list = document.getElementById("archive-transactions");
   list.innerHTML = "";
@@ -1528,7 +1611,7 @@ function renderArchiveModal(monthKey) {
     const li = document.createElement("li");
     li.className = "subtle small";
     li.style.padding = "8px 6px";
-    li.textContent = "No transactions for this month.";
+    li.textContent = t("noTxThisMonth");
     list.appendChild(li);
     return;
   }
