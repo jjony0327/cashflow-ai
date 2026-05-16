@@ -1,0 +1,17 @@
+{
+  "name": "cashflow-ai",
+  "version": "1.0.0",
+  "description": "A small, illustrated finance app that runs entirely in your browser. Two independent sections: a **monthly cashflow** view (transactions, baskets, remaining money) and a **My Assets** view (balances, snapshots, investment growth chart).",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor/cli": "^8.3.4",
+    "@capacitor/core": "^8.3.4",
+    "@capacitor/ios": "^8.3.4"
+  }
+}
